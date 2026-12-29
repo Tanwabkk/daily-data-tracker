@@ -5,11 +5,11 @@ Daily weather readings from [Open-Meteo](https://open-meteo.com/), collected by 
 ## Latest data
 
 <!-- START_DATA -->
-**Salaya, Thailand**, last updated 2026-12-29T13:48:10Z
+**Ratchaburi, Thailand**, last updated 2026-12-29T13:56:28Z
 
 | Date | High (°C) | Low (°C) | Rain (mm) |
 |---|---|---|---|
-| 2026-12-28 | 27.4 | 17.7 | 0.0 |
+| 2026-12-28 | 27.8 | 18.1 | 0.0 |
 <!-- END_DATA -->
 
 Full history: [`data/history.csv`](data/history.csv)
