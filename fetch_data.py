@@ -11,9 +11,9 @@ from pathlib import Path
 import requests
 
 # Change these three values to track a different place.
-CITY = os.getenv("CITY", "Salaya, Thailand")
-LATITUDE = float(os.getenv("LATITUDE", "13.80"))
-LONGITUDE = float(os.getenv("LONGITUDE", "100.32"))
+CITY = os.getenv("CITY", "Ratchaburi, Thailand")
+LATITUDE = float(os.getenv("LATITUDE", "13.52"))
+LONGITUDE = float(os.getenv("LONGITUDE", "99.81"))
 
 API_URL = "https://api.open-meteo.com/v1/forecast"
 ROOT = Path(__file__).resolve().parent
