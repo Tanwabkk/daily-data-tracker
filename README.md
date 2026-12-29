@@ -12,4 +12,6 @@ Daily weather readings from [Open-Meteo](https://open-meteo.com/), collected by 
 | 2026-12-28 | 27.8 | 18.1 | 0.0 |
 <!-- END_DATA -->
 
+![Temperature chart](data/chart.png)
+
 Full history: [`data/history.csv`](data/history.csv)
