@@ -5,10 +5,11 @@ Daily weather readings from [Open-Meteo](https://open-meteo.com/), collected by 
 ## Latest data
 
 <!-- START_DATA -->
-**Ratchaburi, Thailand**, last updated 2026-12-29T13:56:28Z
+**Ratchaburi, Thailand**, last updated 2026-12-30T06:21:46Z
 
 | Date | High (°C) | Low (°C) | Rain (mm) |
 |---|---|---|---|
+| 2026-12-29 | 29.4 | 18.0 | 0.0 |
 | 2026-12-28 | 27.8 | 18.1 | 0.0 |
 <!-- END_DATA -->
 
