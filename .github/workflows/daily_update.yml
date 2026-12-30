@@ -33,6 +33,11 @@ jobs:
 
       - name: Fetch data
         run: python fetch_data.py
+      
+      - name: Fetch air quality
+        id: air
+        continue-on-error: true
+        run: python air_quality.py
 
       - name: Commit and push changes
         run: |
