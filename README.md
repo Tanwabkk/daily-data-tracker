@@ -2,7 +2,7 @@
 
 Daily weather readings from [Open-Meteo](https://open-meteo.com/), collected by GitHub Actions.
 
-## Latest data
+## Latest datas
 
 <!-- START_DATA -->
 **Ratchaburi, Thailand**, last updated 2027-01-02T06:08:27Z
