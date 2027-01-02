@@ -11,7 +11,7 @@ from pathlib import Path
 import requests
 
 # Change these three values to track a different place.
-CITY = os.getenv("CITY", "Ratchaburi, Thailand")
+CITY = os.getenv("CITY", "Bangkok, Thailand")
 LATITUDE = float(os.getenv("LATITUDE", "13.52"))
 LONGITUDE = float(os.getenv("LONGITUDE", "99.81"))
 
