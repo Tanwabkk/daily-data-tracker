@@ -4,4 +4,5 @@ date,city,temp_max_c,temp_min_c,precipitation_mm,fetched_at_utc
 2026-12-29,"Ratchaburi, Thailand",29.4,18.0,0.0,2026-12-30T06:21:46Z
 2026-12-30,"Ratchaburi, Thailand",30.7,19.0,0.0,2026-12-31T06:18:04Z
 2026-12-31,"Ratchaburi, Thailand",32.2,20.8,0.0,2027-01-01T06:51:53Z
+2027-01-01,"Bangkok, Thailand",32.7,21.2,0.0,2027-01-02T06:50:29Z
 2027-01-01,"Ratchaburi, Thailand",32.7,21.2,0.0,2027-01-02T06:08:27Z
