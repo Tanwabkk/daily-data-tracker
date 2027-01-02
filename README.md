@@ -2,7 +2,7 @@
 
 Daily weather readings from [Open-Meteo](https://open-meteo.com/), collected by GitHub Actions.
 
-## Latest datas
+## Latest data
 
 <!-- START_DATA -->
 **Bangkok, Thailand**, last updated 2027-01-02T06:50:29Z
@@ -13,3 +13,5 @@ Daily weather readings from [Open-Meteo](https://open-meteo.com/), collected by 
 <!-- END_DATA -->
 
 Full history: [`data/history.csv`](data/history.csv)
+
+
